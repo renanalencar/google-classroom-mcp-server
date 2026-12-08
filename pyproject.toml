@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "classroom-mcp-proxy"
+version = "0.1.0"
+description = "Zero-dependency local stdio-to-HTTP MCP proxy for Google Classroom MCP with automatic OAuth2 token refresh"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+classroom-mcp-proxy = "classroom_mcp_proxy.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

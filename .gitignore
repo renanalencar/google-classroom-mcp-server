@@ -1,0 +1,10 @@
+.env
+.secrets/
+client_secret_*.json
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.venv/
