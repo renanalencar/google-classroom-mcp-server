@@ -25,7 +25,7 @@ pip install -e .
 You can also run it directly from a git URL without cloning:
 
 ```bash
-uvx --from "git+https://github.com/<org>/classroom-mcp-proxy.git" classroom-mcp-proxy --help
+uvx --from "git+https://github.com/renanalencar/google-classroom-mcp-server.git" classroom-mcp-proxy --help
 ```
 
 ## 2. Enable Google Classroom MCP for Google Workspace
